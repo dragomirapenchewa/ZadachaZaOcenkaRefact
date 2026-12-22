@@ -1,0 +1,7 @@
+C:\Users\1212-3\Desktop\minkov 11a\ZadZaOc\Kalkolator\bin\Debug\Kalkolator.exe.config
+C:\Users\1212-3\Desktop\minkov 11a\ZadZaOc\Kalkolator\bin\Debug\Kalkolator.exe
+C:\Users\1212-3\Desktop\minkov 11a\ZadZaOc\Kalkolator\bin\Debug\Kalkolator.pdb
+C:\Users\1212-3\Desktop\minkov 11a\ZadZaOc\Kalkolator\obj\Debug\Kalkolator.csproj.AssemblyReference.cache
+C:\Users\1212-3\Desktop\minkov 11a\ZadZaOc\Kalkolator\obj\Debug\Kalkolator.csproj.CoreCompileInputs.cache
+C:\Users\1212-3\Desktop\minkov 11a\ZadZaOc\Kalkolator\obj\Debug\Kalkolator.exe
+C:\Users\1212-3\Desktop\minkov 11a\ZadZaOc\Kalkolator\obj\Debug\Kalkolator.pdb
